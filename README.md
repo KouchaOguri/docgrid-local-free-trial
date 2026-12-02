@@ -63,10 +63,10 @@
 | Dify / FastGPT 直接导入分块（`dify_ready/*_chunks.md`） | ❌ | ✅ |
 | 命令行批量模式（`DocGridPro.exe extract`） | ❌ | ✅ |
 
-### 获取 Pro 批量版（`¥69` 一次性买断，立即解锁高速直链）
+### 获取 Pro 批量版（`¥69` 一次性买断，无续费）
 - 👉 **[前往爱发电官方主页获取 Pro v1.1.0 独立离线版（¥69 买断，支持微信 / 支付宝）](https://ifdian.net/a/hachileviathan)**
   - **无自动续费**：爱发电按月赞助为单次预付，选择 1 个月（`¥69`）即一次性买断，无需续费；
-  - **付款即自动解锁**：支付完成后，立即解锁主页置顶【仅本方案可见】的交付动态，获取 `docgrid-local-pro-v1.1.0-win64.zip`（32.35 MB）国内高速直链与 SHA-256 校验值；
+  - **交付方式**：目前创作者认证审核中（预计 1-5 个工作日开通爱发电自动发货/自动解锁动态）；审核期间发电后，请通过爱发电私信或发邮件至 `hachileviathan@gmail.com`（附订单截图），获取 `docgrid-local-pro-v1.1.0-win64.zip`（32.35 MB）国内高速直链与 SHA-256 校验值；认证通过后即升级为付款自动解锁；
   - 永久离线使用，免费同步 `v1.x` 后续更新。
 - 如需反馈真实 PDF 排版问题或咨询企业批量授权：
   - 提交 [GitHub Issue](https://github.com/KouchaOguri/docgrid-local-free-trial/issues/new)，或
