@@ -4,19 +4,28 @@
 
 > **Windows 10/11 解压双击即用 · 无需安装 Python · 首次运行也不联网 · 仅绑定本机 `127.0.0.1`**  
 > 专为禁止将未披露财报、研报、合同、对账单上传至任何云端的 **财务 / 审计 / 投研 / AI 知识库（Dify / FastGPT / RagFlow）** 用户打造。  
+> **国内高速直下产品页（无需梯子）**：[https://docgrid.regpulsehq.com](https://docgrid.regpulsehq.com)  
 > **作者爱发电官方主页（Pro 版获取与版本更新）**：[https://ifdian.net/a/hachileviathan](https://ifdian.net/a/hachileviathan)
 
 ---
 
-## 立即下载免费离线试用版（v1.1.0 Win64 独立便携版）
+## 立即下载免费离线试用版（v1.1.1 Win64 独立便携版）
 
-👉 **[前往 Releases 下载 `docgrid-local-trial-v1.1.0-win64.zip`（32.36 MB）](https://github.com/KouchaOguri/docgrid-local-free-trial/releases/latest)**
+- 🚀 **国内高速直链下载（无需 GitHub 加速）**：[前往 `docgrid.regpulsehq.com` 一键下载免费试用版（32.36 MB）](https://docgrid.regpulsehq.com/download/trial?src=github_readme)
+- 📦 **GitHub Releases 下载**：[前往 Releases 下载 `docgrid-local-trial-v1.1.1-win64.zip`（32.36 MB）](https://github.com/KouchaOguri/docgrid-local-free-trial/releases/latest)
 
 1. 下载并解压到任意本地文件夹；
 2. 双击 **`启动免费试用版.bat`**（无需安装 Python，首次也无需联网）；
 3. 浏览器自动打开 `http://127.0.0.1:8765`，直接拖入你手头的原生 PDF 实测提取效果！
 
-*校验码（SHA-256）*：见 Release 附带的 `SHA256SUMS.txt`。
+*校验码（SHA-256）*：`d96295f861e0731693132324ac53a24b4ad6930d50c93fcc18af7b559aecea97`（亦见 Release 附带的 `SHA256SUMS.txt`）。
+
+---
+
+## v1.1.1 真实公开 A 股季报实测升级（宁德时代 / 平安银行）
+
+- **自动修复 Word/WPS 导出财报错位幽灵列**：真实巨潮资讯网《宁德时代 2025 年三季度报告》第 1 页原始提取为 `15×14` 稀疏错位网格且指标名跨行断裂，v1.1.1 自动归一为干净 **`10×5`** 财务表（29/29 数值 100% 保留，`归属于上市公司股东的净利润（千元）` 等长指标名完整合行）；全报告 12 页 20 张有框表 **415/415 数值全部保真**。
+- **自动修复中文单元格断词换行与括号负数**：真实《平安银行 2025 年三季度报告》有框主表 23 张 **667/667 数值全部保真**，`扣除非经常性损益后归属于本行股东的净利润` 零断词换行，`(-5,400.00)` / `(9.2%)` / `（6,240.25）` 均写为 Excel 真实负数/负百分比。
 
 ---
 
@@ -47,6 +56,7 @@
 
 - **仅支持原生数字 PDF**（鼠标能直接选中文字的 PDF），**不包含图片扫描件 OCR 识别**。
 - 遇到纯图片扫描页或加密 PDF，程序会在审计清单 `manifest.json / manifest.csv` 中诚实标注 `needs_ocr` / `encrypted_pdf` 并跳过，绝不胡编内容。
+- 部分银行财报附注采用**不连续分段底线表**（非完整横线），目前仍在持续迭代，强烈建议先用免费试用版拿手头真实文档实测。
 - 仅支持 **Windows 10 / 11（64 位）**。
 
 ---
