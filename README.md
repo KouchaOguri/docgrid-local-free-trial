@@ -31,7 +31,7 @@
 
 ## 为什么做这个工具？（实测解决的 4 个高频痛点）
 
-| 常见痛点 | 简表 PDF（DocGrid Local v1.1.0）的处理方式 |
+| 常见痛点 | 简表 PDF（DocGrid Local v1.1.1）的处理方式 |
 |---|---|
 | 公司合规严禁把财报/合同传到在线网站或大模型 API | **100% 物理断网运行**：内置离线 `cl100k_base` 词表缓存，严格仅监听 `127.0.0.1`，通过禁网隔离验收。 |
 | 国内年报/研报大量使用**中文标准三线表**（无竖线），普通工具漏检或切碎 | **有框网格表 + 中文标准三线表双引擎识别**：自动保持表头与列对齐。 |
@@ -74,9 +74,9 @@
 | 命令行批量模式（`DocGridPro.exe extract`） | ❌ | ✅ |
 
 ### 获取 Pro 批量版（`¥69` 一次性买断，无续费）
-- 👉 **[前往爱发电官方主页获取 Pro v1.1.0 独立离线版（¥69 买断，支持微信 / 支付宝）](https://ifdian.net/a/hachileviathan)**
+- 👉 **[前往爱发电官方主页获取 Pro v1.1.1 独立离线版（¥69 买断，支持微信 / 支付宝）](https://ifdian.net/a/hachileviathan)**（国内高速介绍与预约页：[https://docgrid.regpulsehq.com](https://docgrid.regpulsehq.com)）
   - **无自动续费**：爱发电按月赞助为单次预付，选择 1 个月（`¥69`）即一次性买断，无需续费；
-  - **交付方式**：目前创作者认证审核中（预计 1-5 个工作日开通爱发电自动发货/自动解锁动态）；审核期间发电后，请通过爱发电私信或发邮件至 `hachileviathan@gmail.com`（附订单截图），获取 `docgrid-local-pro-v1.1.0-win64.zip`（32.35 MB）国内高速直链与 SHA-256 校验值；认证通过后即升级为付款自动解锁；
+  - **交付方式**：目前爱发电创作者认证审核中（预计 1–2 个工作日，审核期间公开主页暂显示「未认证创作者」）；过审后将立即升级为付款自动解锁国内高速直链，亦可先在 [docgrid.regpulsehq.com](https://docgrid.regpulsehq.com) 留下邮箱预约开通通知或发邮件至 `hachileviathan@gmail.com` 获取 `docgrid-local-pro-v1.1.1-win64.zip`（32.35 MB，SHA-256 `a5f4458ec1be87fd4c77a3c5761dc9053f4bad105c82d21f253e28bf922f4faa`）；
   - 永久离线使用，免费同步 `v1.x` 后续更新。
 - 如需反馈真实 PDF 排版问题或咨询企业批量授权：
   - 提交 [GitHub Issue](https://github.com/KouchaOguri/docgrid-local-free-trial/issues/new)，或
