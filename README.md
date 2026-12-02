@@ -1,0 +1,70 @@
+# 简表 PDF（DocGrid Local）— 免装 Python · 100% 离线 PDF 表格转 Excel & Dify RAG 提取工具
+
+![简表 PDF 封面](./assets/cover.png)
+
+> **Windows 10/11 解压双击即用 · 无需安装 Python · 首次运行也不联网 · 仅绑定本机 `127.0.0.1`**  
+> 专为禁止将未披露财报、研报、合同、对账单上传至任何云端的 **财务 / 审计 / 投研 / AI 知识库（Dify / FastGPT / RagFlow）** 用户打造。
+
+---
+
+## 立即下载免费离线试用版（v1.1.0 Win64 独立便携版）
+
+👉 **[前往 Releases 下载 `docgrid-local-trial-v1.1.0-win64.zip`（32.36 MB）](https://github.com/KouchaOguri/docgrid-local-free-trial/releases/latest)**
+
+1. 下载并解压到任意本地文件夹；
+2. 双击 **`启动免费试用版.bat`**（无需安装 Python，首次也无需联网）；
+3. 浏览器自动打开 `http://127.0.0.1:8765`，直接拖入你手头的原生 PDF 实测提取效果！
+
+*校验码（SHA-256）*：见 Release 附带的 `SHA256SUMS.txt`。
+
+---
+
+## 为什么做这个工具？（实测解决的 4 个高频痛点）
+
+| 常见痛点 | 简表 PDF（DocGrid Local v1.1.0）的处理方式 |
+|---|---|
+| 公司合规严禁把财报/合同传到在线网站或大模型 API | **100% 物理断网运行**：内置离线 `cl100k_base` 词表缓存，严格仅监听 `127.0.0.1`，通过禁网隔离验收。 |
+| 国内年报/研报大量使用**中文标准三线表**（无竖线），普通工具漏检或切碎 | **有框网格表 + 中文标准三线表双引擎识别**：自动保持表头与列对齐。 |
+| 导出的 CSV 在 Windows Excel 里中文乱码，括号负数 `（6,240.25）` 变文本 | CSV 默认内置 **UTF-8-BOM** 双击不乱码；Pro 版 `tables_all.xlsx` 自动识别全角/半角括号负数、人民币/美元/欧元与百分比为**真实 Excel 数值**。 |
+| Dify / FastGPT 直接传 PDF 经常切碎表格、中文多空格、丢页码 | 智能 CJK 段落拼接 + `<!-- page: N -->` 页码锚点 + 严格 `<= 512 tokens` 的确定性分块，保留精确页码与表格 ID 溯源。 |
+
+### 中文标准三线表实测输出示例（`REAL_PDF_AUDIT.json`）
+
+```markdown
+| 业务分部 | 本期收入(万元) | 上期收入(万元) | 毛利率 |
+| --- | --- | --- | --- |
+| 企业云服务 | 8,420.00 | 6,910.50 | 68.40% |
+| 行业数据中台 | 3,150.25 | 2,890.00 | 54.15% |
+| 专业实施服务 | 910.25 | 699.50 | 31.20% |
+```
+
+*诚实说明*：上述精度与基准数据来自 20 份标准财务/多栏合成基准（有框表格 `335/335` 单元格 100% 精确、`0/218` 数值错误、`0` 分块越界）及 5 份中文字体财报/三线表/跨页表/混合扫描件压力测试。不同券商或企业的真实 PDF 排版差异极大，**强烈建议先下载免费试用版用你自己的文件实测**。
+
+---
+
+## 诚实边界（不支持项）
+
+- **仅支持原生数字 PDF**（鼠标能直接选中文字的 PDF），**不包含图片扫描件 OCR 识别**。
+- 遇到纯图片扫描页或加密 PDF，程序会在审计清单 `manifest.json / manifest.csv` 中诚实标注 `needs_ocr` / `encrypted_pdf` 并跳过，绝不胡编内容。
+- 仅支持 **Windows 10 / 11（64 位）**。
+
+---
+
+## 免费试用版 vs Pro 批量版（`¥69` 一次性买断）
+
+| 功能项 | 免费试用版（GitHub Releases） | Pro 批量版（`¥69` 一次性买断，无续费） |
+|---|---|---|
+| 免装 Python · 100% 离线运行 | ✅ | ✅ |
+| 有框网格表 + 中文标准三线表提取 | ✅ | ✅ |
+| 干净 Markdown + UTF-8-BOM CSV | ✅ | ✅ |
+| 单次文件上限 / 页数上限 | 1 份 / 20 页 | **200 份整个文件夹递归批量 / 200 页** |
+| 汇总 Excel 工作簿（`tables_all.xlsx`，真实数值/百分比格式） | ❌ | ✅ |
+| Dify / FastGPT 直接导入分块（`dify_ready/*_chunks.md`） | ❌ | ✅ |
+| 命令行批量模式（`DocGridPro.exe extract`） | ❌ | ✅ |
+
+### 获取 Pro 批量版（`¥69` 一次性买断）
+- 线上自助收款页正在完成国内平台创作者通道切换；如需立即获取 Pro 独立便携版或反馈真实 PDF 排版问题，欢迎：
+  - 提交 [GitHub Issue](https://github.com/KouchaOguri/docgrid-local-free-trial/issues/new)，或
+  - 发邮件至 `hachileviathan@gmail.com`（主题注明 `简表 PDF Pro`）。
+
+> 亦提供云端 API / MCP 版本（按页计费 `$1 / 1,000 页`，适合 n8n / LangChain / AI Agent 自动化流水线）：[Apify Store — PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/hachimi/pdf-to-markdown-rag-extractor)
